@@ -1,0 +1,11 @@
+# Build outputs
+/monogame-tutorial/obj/
+/monogame-tutorial/bin/
+
+# Built content (keep source .mgcb files but ignore built content)
+/monogame-tutorial/Content/bin/
+/monogame-tutorial/Content/obj/
+
+# Optional: Add common patterns
+*.user
+.vs/
